@@ -1,5 +1,7 @@
 # 自律存折
 
+> English version: [README.en.md](./README.en.md)
+
 面向大学生的自律计时与 DDL 管理应用。把专注时长存成硬币，用硬币兑换延迟满足；同时管理课程、考试与项目截止日期。
 
 在线地址：<https://liv09343-cs.github.io/self-discipline-passbook/>
